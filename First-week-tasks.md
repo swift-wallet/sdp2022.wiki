@@ -1,4 +1,4 @@
-First week tasks (put each of them in the “Sprint Tasks” column) :
+First week tasks (put each of them if they are not already there in the “Sprint Tasks” column) :
 * Every team member must read the development process doc: https://github.com/sweng-epfl/public/blob/main/sdp/Process.md 
 * Send your GitHub usernames (and corresponding names) to coaches by email
 * Fill your Product Backlog with user stories (as much as possible, and you need to have at least enough user stories for everyone to have enough work for the 1st actual sprint next week) and roughly sort them by priority
