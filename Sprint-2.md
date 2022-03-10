@@ -14,7 +14,9 @@ I designed an activity (CryptoValuesActivity) on which one can see the current v
 
 ## Victor (Scrum Master)
 
-I managed to implement one of my 2 assigned tasks for the sprint. I way underestimated the time it would take me for the first task (perhaps due to this being the first bit of Android coding for me). I also planned a demo for the week, but it was a kind of hard because there aren't many features at this stage.
+I managed to implement one of my 2 assigned tasks for the sprint. I way underestimated the time it would take me for the first task (perhaps due to this being the first bit of Android coding for me and also the CI not passing tests). 
+
+I also planned a demo for the week, but it was a kind of hard because there aren't many features at this stage.
 
 ## Overall team
 
