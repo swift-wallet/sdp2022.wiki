@@ -8,6 +8,8 @@ This week was mostly for comprehension and structuring the work. Next week I sho
 
 ## Andrew
 
+Worked on the wallet balance page to display a temporary balance of different digital currency. Encountered some problems with testing and code coverage. Problem was resolved with some research into how to set up the ide and correction of some typos within the code.
+
 ## Diego
 
 The QR code tasks took the expected time to do even if most of the time was used to create some tests which I found particularly cumbersome. Otherwise I spent more than 7 hours this week because of the codeclimate's bad configuration.
