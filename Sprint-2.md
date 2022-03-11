@@ -2,6 +2,10 @@
 
 ## Anders
 
+User profile model took a little bit less time than expected. Android studio comprehension and test writing took most of the of the time in it.
+Figma took me the estimated number of hours.
+This week was mostly for comprehension and structuring the work. Next week I should clean up and add the proper coverage.
+
 ## Andrew
 
 ## Diego
