@@ -6,11 +6,18 @@
 
 ## Diego
 
+The QR code tasks took the expected time to do even if most of the time was used to create some tests which I found particularly cumbersome. Otherwise I spent more than 7 hours this week because of the codeclimate's bad configuration.
+
 ## Eymeric
 
 I designed an activity (CryptoValuesActivity) on which one can see the current values of many cryptocurrencies taken from coinmarketcap and search for them (filter them) by typing the beginning of their name or symbol in the search bar. I added a button to the MainActivity to get to this one.
 
 ## Jérôme
+
+I'll have to take more time for next sprint to work on the tests for the authentication, I worked on it too late so I realized it was not possible to do with just Espresso.
+To get my time estimate right, I should have started by going through the firebase testing documentation part earlier before making the feature to be sure I could build the tests in the required time.
+
+The standup meetings were useful to organize with the User part from Anders and get some thoughts from other on my work but in the future we should probably make them shorter by not going too much into details.
 
 ## Victor (Scrum Master)
 
