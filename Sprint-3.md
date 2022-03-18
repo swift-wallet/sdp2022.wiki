@@ -8,7 +8,7 @@ This week, I was able to better catch my objectives and manage my time. My tasks
 
 ## Diego (Scrum Master)
 
-This week I was not sure how exactly I was going to implement my "seed" task so I decided to split it into two parts for next week because it was more work than I expected, but I managed to finish what I wanted to be done and all the classes and models are ready to be implemented on views. I spent the right time working on the project so that was fine !
+This week I was not sure how exactly I was going to implement my "seed" task so I decided to split it into two parts for next week because it was more work than I expected, but I managed to finish what I wanted to be done and also the things that I did partially are waiting for me on a branch for next week. I spent the right time working on the project so that was fine !
 
 ## Eymeric
 
