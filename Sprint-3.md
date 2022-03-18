@@ -10,7 +10,6 @@
 
 ## Eymeric
 
-I designed an activity (CryptoValuesActivity) on which one can see the current values of many cryptocurrencies taken from coinmarketcap and search for them (filter them) by typing the beginning of their name or symbol in the search bar. I added a button to the MainActivity to get to this one.
 
 ## Jérôme
 
