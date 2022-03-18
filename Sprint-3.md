@@ -14,6 +14,7 @@ This week I was not sure how exactly I was going to implement my "seed" task so 
 
 ## Eymeric
 
+For me it was nearly impossible to work on the project, I’m still sick since sunday and couldn’t advance on my tasks. I dispatched them to the next week as I partially began them.
 
 ## Jérôme
 
