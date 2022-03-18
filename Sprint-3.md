@@ -6,7 +6,7 @@
 
 ## Diego (Scrum Master)
 
-
+This week I was not sure how exactly I was going to implement my "seed" task so I decided to split it into two parts for next week because it was more work than I expected, but I managed to finish what I wanted to be done and all the classes and models are ready to be implemented on views.
 
 ## Eymeric
 
