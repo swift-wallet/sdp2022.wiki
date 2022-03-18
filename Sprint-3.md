@@ -24,3 +24,6 @@ A good result from our meeting was to make the decision to try and setup the ent
 I managed to finish the main task I had for this sprint. I didn't manage to work on the other one because I had to wait for other refactoring and features to be finished in the codebase. I think this is due to us still being at the start of the project and figuring out the proper structure. But I also think in the future we should be careful to not have tasks that depend on each other in the same sprint.
 
 ## Overall team
+
+Most tasks were implemented this week, some dependences between tasks appeared later in the week but we managed to handle them right. 
+The UI was improved a lot and we managed to plan the application flow together and that helped us a lot.
