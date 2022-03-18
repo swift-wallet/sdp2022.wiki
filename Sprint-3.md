@@ -2,11 +2,13 @@
 
 ## Anders
 
+This week, I was able to better catch my objectives and manage my time. My tasks took a bit more than 08:00 but the overall estimate was more accurate than last week and in contrast to last week, there wasn’t any overlap in our task / work. The only default is that the current features/model for users are pretty simple and they will need to be updated from week to week as the user grows more complex.
+
 ## Andrew
 
 ## Diego (Scrum Master)
 
-This week I was not sure how exactly I was going to implement my "seed" task so I decided to split it into two parts for next week because it was more work than I expected, but I managed to finish what I wanted to be done and all the classes and models are ready to be implemented on views.
+This week I was not sure how exactly I was going to implement my "seed" task so I decided to split it into two parts for next week because it was more work than I expected, but I managed to finish what I wanted to be done and all the classes and models are ready to be implemented on views. I spent the right time working on the project so that was fine !
 
 ## Eymeric
 
