@@ -8,7 +8,7 @@ This week my estimation was fine for both issues but I lost a lot of time fixing
 
 **Anders: (scrum master)**
 
-This week, I was able to complete all my tasks. Nevertheless, code coverage still need to be a little bit better but this will be done next week as we have now proper emulator for it. Time prediction were accurate and I'm satisfied with the done work.
+This week, I was able to complete all my tasks. Nevertheless, code coverage still need to be a little bit better but this will be done next week as we have now proper emulator for it. Time prediction were accurate and I'm satisfied with the done work however I merged my branch late with the main while some of the code has already been refactored leading to bad coverage. For the next week, I need to better organise my pull requests.
 
 **Victor:**
 
@@ -17,3 +17,4 @@ This week I managed to get a good bit of work done. While working on one of my t
 **Overall team:**
 
 We made some very good progress as we implemented better than expected (for most of us) the functionalities we wanted. Code has been cleaned up but stil need some coverage for next week ...   
+Some work need to be done for next week while organising the pull requests and merging.
