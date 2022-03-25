@@ -9,3 +9,11 @@ This week my estimation was fine for both issues but I lost a lot of time fixing
 **Anders: (scrum master)**
 
 This week, I was able to complete all my tasks. Nevertheless, code coverage still need to be a little bit better but this will be done next week as we have now proper emulator for it. Time prediction were accurate and I'm satisfied with the done work.
+
+**Victor:**
+
+This week I managed to get a good bit of work done. While working on one of my tasks I noticed that it would require some refactoring of previous code so I had to create a new issue for that. This meant that my second task was split into 2 issues, one of which was pushed to next sprint. I'm pretty happy though, as the end result with the refactoring is pretty clean and will be useful later down the road. My time estimates are getting pretty good as well.
+
+**Overall team: **
+
+We made some very good progress as we implemented better than expected (for most of us) the functionalities we wanted. Code has been cleaned up but stil need some coverage for next week ...   
