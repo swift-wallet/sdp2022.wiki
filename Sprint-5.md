@@ -14,7 +14,8 @@ The estimated time was fine for my tasks, I just had to spend a lot of time figh
 
 ### Eymeric:
 
-TODO
+Finished setting up the Binance API request for past values of a cryptocurrency in order to draw graphs according to it. However, the graph still cannot be shown. 
+Clicking a cryptocurrency from the CryptoValuesActivity now opens a new activity and retrieves the data related to it.
 
 ### Jérôme (Scrum Master):
 
