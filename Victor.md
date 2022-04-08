@@ -1,0 +1,1 @@
+This sprint I spent a lot of time on my refactoring task getting to learn Hilt. I also helped out a bit with Anders' refactoring. Time estimates were not good this sprint, I hope they'll be back to being good for next sprint
