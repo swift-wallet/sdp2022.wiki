@@ -1,0 +1,1 @@
+This week was tougher than the previous, Hilt is not easy to understand. I had some problems installing for the project but I finally managed to do it. I added the dependencies I wanted where I wanted. In summary, It took me 1 or 2 hours on top of what I expected but I managed to finish it properly !
