@@ -15,3 +15,5 @@ For me it was fine also, i managed to achieve want I wanted. As usual, testing o
 ## **Jerome**
 I did too many modifications for this sprint in one throw thus I had too many features to test and it was getting out of hand with the recent hilt integration which make it harder to test. In the end I catched up to my estimate time by taking my refactoring and doing a PR without the new feature that I will finish next sprint.
 
+## **Eymeric**
+I had a few last minute issues with some tests that didn't pass, so I'll have to solve that next week. Also the CandleSticks graph fails to draw the candles properly sometimes, so I'll have to look into that. Otherwise, I'm pretty happy with this week.
