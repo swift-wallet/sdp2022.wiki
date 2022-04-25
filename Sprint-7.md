@@ -11,3 +11,7 @@ Was an okay week for me. There was a small issue with the CI and local tests rep
 ## **Anders**:
 
 For me it was fine also, i managed to achieve want I wanted. As usual, testing on the CI is rough and takes some times to debug. Next weeks will be more challenging !
+
+## **Jerome**
+I did too many modifications for this sprint in one throw thus I had too many features to test and it was getting out of hand with the recent hilt integration which make it harder to test. In the end I catched up to my estimate time by taking my refactoring and doing a PR without the new feature that I will finish next sprint.
+
