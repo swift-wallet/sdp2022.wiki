@@ -7,6 +7,8 @@
 ## Diego (Scrum Master)
 
 ## Eymeric
+This week I fixed all the bugs that were still there when drawing the candle graphs and improved the design a bit. I also changed the API that was used to get the data for the last value of the cryptos so that we can make more requests for free. 
+I will spend some time next week to improve the design and add a few useful to important features to these activities. 
 
 ## Jérôme
 
