@@ -1,6 +1,7 @@
 # Sprint 8 Summaries
 
 ## Anders
+This week was more difficult than expected. I took a long time doing refactoring of tests and didn't have time to finish my other task. As a consequence, I'll finish it next week. Otherwise, I'm pretty happy with the work done since it greatly improves coverage and will help other team members.
 
 ## Andrew
 
