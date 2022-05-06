@@ -6,6 +6,7 @@ This week was a bit difficult as I was struggling with codeclimate. I hope It wi
 ## Andrew
 
 ## Diego
+It was time to improve a bit the UI which I did, also for once cirrus did not complain too much on my PR, I guess I was lucky. I managed to achieve what I wanted for this week and the client feature did work well in the end, that's nice.
 
 ## Eymeric
 
