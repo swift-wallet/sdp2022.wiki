@@ -16,4 +16,4 @@ I did my part fine this week, with a good estimate. I had little time available 
 I got all my tasks done for the week and the time estimates were once again good.
 
 ## Overall Team
-The team did a good job this sprint overall. We didn't run into any issues and everyone seems to have been able to get their tasks done smoothly.
+The team did a good job overall this sprint. We didn't run into any issues and everyone seems to have been able to get their tasks done smoothly.
