@@ -1,6 +1,7 @@
 # Sprint 10 Summaries
 
 ## Anders
+This week everything went fine. The only small problem I had is that I didn't manage to merge my second PR for this week for the fragment refactoring. I finally managed to merge my PR from the last week and i managed to merge the PR with package refactoring. As always, main issue is time.
 
 ## Andrew
 
