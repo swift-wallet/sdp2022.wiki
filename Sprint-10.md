@@ -5,6 +5,7 @@
 ## Andrew
 
 ## Diego
+Everything went fine at the beginning but as soon as we tried to refactor the directories, hilt did not want to work anymore on my computer. I had to reset everything and it blocked me for a while but I managed to fix it and still finish my tasks.
 
 ## Eymeric
 I managed to finish everything I wanted to do this week in roughly the right amount of time. It took quite some time to figure out exactly how to make everything work well together but I had expected the struggle. I also spent some time improving coverage.
