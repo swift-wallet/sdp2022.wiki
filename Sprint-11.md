@@ -14,4 +14,4 @@ However, I managed to add a nice feature that now calculates the value of a give
 
 ## Victor 
 
-
+Everything went well on my end. I got all my tasks done and my time estimates were good
