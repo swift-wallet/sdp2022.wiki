@@ -21,6 +21,6 @@ I had little time to make every of my issues so I decided to focus on making the
 
 Everything went well on my end. I got all my tasks done and my time estimates were good
 
-## Team Summary:
+## Overall Team:
 
 Overall, sprint tasks were achieved. However, with the project becoming more and more bigger, CI issues (these weeks were for test randomly failing), testing take more time. Nevertheless, we managed to fix code climate issues relating to coverage which is nice. 
