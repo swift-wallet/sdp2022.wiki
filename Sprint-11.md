@@ -12,6 +12,8 @@ However, I managed to add a nice feature that now calculates the value of a give
 
 ## Jérôme
 
+I had little time to make every of my issues so I decided to focus on making the app and code cleaner instead of adding a new feature which ended as a good choice as I was able to manage this part in a good time estimate.
+
 ## Victor 
 
 Everything went well on my end. I got all my tasks done and my time estimates were good
