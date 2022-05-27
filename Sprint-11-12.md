@@ -1,10 +1,12 @@
-# Sprint 10 Summaries
+# Sprint 11+12 Summaries
 
 ## Anders
 
 ## Andrew
 
 ## Diego
+
+These weeks I had less time than usual, but I managed to finish my tasks and focus on some refactoring and test making.
 
 ## Eymeric (scrum master)
 This sprint was pretty disappointing. After spending hours trying to find a way to make the candles graph more interactive, I found that the library I used was very restraining on the regard.
