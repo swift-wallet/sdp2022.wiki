@@ -1,6 +1,7 @@
 # Sprint 11+12 Summaries
 
 ## Anders
+These 2 weeks were pretty difficult for me. I recently changed my computer and I have been big issues running the tests without problems. I was able to merge a part of my work and make a pull request for the feature I had to do but it's not fully complete as I wasnt able to properly test it. On top of this, i have issues with the CI randomly failing a test passing on local. 
 
 ## Andrew
 
@@ -19,3 +20,7 @@ I had little time to make every of my issues so I decided to focus on making the
 ## Victor 
 
 Everything went well on my end. I got all my tasks done and my time estimates were good
+
+## Team Summary:
+
+Overall, sprint tasks were achieved. However, with the project becoming more and more bigger, CI issues (these weeks were for test randomly failing), testing take more time. Nevertheless, we managed to fix code climate issues relating to coverage which is nice. 
